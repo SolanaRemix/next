@@ -77,6 +77,14 @@ export function App() {
 
   return (
     <main className="app-shell">
+      {/* LOCAL BETA-ONLY CHANGE: not committed upstream. */}
+      <div
+        role="alert"
+        data-testid="beta-banner"
+        style={{ position: "sticky", top: 0, zIndex: 9999, background: "#b45309", color: "#fff", padding: "10px 16px", textAlign: "center", fontWeight: 700, fontSize: "14px", letterSpacing: "0.02em" }}
+      >
+        BETA PREVIEW · development mode · testnet only · do not connect wallets holding real funds
+      </div>
       <header className="app-header">
         <a className="brand" href="/" aria-label="Mega Gods Prompt NEXT home"><span className="brand-mark">M</span> MEGA GODS <span>NEXT</span></a>
         <button className="text-button" type="button" onClick={() => setReplayOnboarding(true)}>Replay onboarding</button>
